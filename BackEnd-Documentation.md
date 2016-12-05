@@ -1,4 +1,3 @@
-# Backend Documentation
 MySQL was used for the database.
 
 "GetAllLocations.php" returns all the data in the "Users1" table.
