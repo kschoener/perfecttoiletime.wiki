@@ -1,15 +1,15 @@
-# Adding a Bathroom
+## Adding a Bathroom
 - AddBathroomActivity.java is the activity where a user can add a bathroom at UB to the database.
 - This will appear when a user long presses on the map. The longitude/latitude of that location will be used.
 - Has a spinner, a text field and a button for the user to use.
  * Spinner allows the user to select which building at UB has the bathroom that they wish to add.
  * Text field allows the user to enter a brief description of the bathroom
  * Once the user enters that information and clicks the add bathroom button, four Strings (name, description, latitude and longitude) for that bathroom will be added to the database.
-# Preference Setting
+## Preference Setting
 - PreferenceActivity.java is the activity where a user can setting their preference for a bathroom at UB and save their preference to the database. 
 - This will appear when click the setting preference button.
 - with multiple process bar to set different level of preference.
 - a save button to save the data to the database.
-# Rating 
+## Rating 
 - RatingActivity.java is the activity that user can rating the restroom that they are currently at or based on their experience. 
 - a save button can save the ratting the user set to database.
