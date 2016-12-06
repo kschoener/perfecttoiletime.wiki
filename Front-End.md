@@ -15,3 +15,8 @@
 ## Rating 
 - RatingActivity.java is the activity that user can rating the restroom that they are currently at or based on their experience. 
 - a save button can save the ratting the user set to database.
+
+## Select Gender
+- When first time open up the app, user need to select their gender in order to get the right restroom they would like to go.
+- With two image button, once gender selected, theme will change according to the gender that the user choose.
+- Also, save the gender info into database at same time. 
