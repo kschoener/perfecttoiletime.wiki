@@ -14,8 +14,8 @@ This system will also allow us to contact maintenance if there is anything wrong
 
 HOW TO CLONE REPOSITORY:
 
-  Using terminal:
-    > git clone https://github.com/kschoener/perfecttoiletime
+Using terminal:
+- > git clone https://github.com/kschoener/perfecttoiletime
 
   Using github.com:
     - Make sure you are located in the master branch (this is loaded by default).
