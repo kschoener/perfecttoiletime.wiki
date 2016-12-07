@@ -19,4 +19,8 @@
 ## Select Gender
 - When first time open up the app, user need to select their gender in order to get the right restroom they would like to go.
 - With two image button, once gender selected, theme will change according to the gender that the user choose.
-- Also, save the gender info into database at same time. 
+- Also, save the gender info into database at same time.
+
+## Find Bathroom
+- The 'Find Bathroom' button located on the bottom of the Map page of the app, finds the closest bathroom to the user's location.
+- The findClosest method, as well as its helper methods, are located in MapsActivity.java
